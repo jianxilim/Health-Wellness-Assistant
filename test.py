@@ -22,7 +22,7 @@ def create_glowing_title(root, text):
 
 # ============================
 # MAIN MENU WINDOW
-# ============================
+# ============================  
 def main_menu():
     clear_window()
     root.configure(bg="#c9d6ff")
